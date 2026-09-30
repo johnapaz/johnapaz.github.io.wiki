@@ -122,3 +122,14 @@ Resume categories: Developer/API Tech Writer; Knowledge Manager; Content Designe
 Desktop introduction stickiness must work in ordinary shorter desktop windows too. The earlier 760px height exception was too broad. Current compact prototype stays sticky above 450px viewport height and scrolls at exceptionally short heights to keep links reachable. Mobile/stacked introduction scrolls normally.
 
 Implemented in `c60c8182b7c9b28db307e06d8a342c4028af8c09` on `v2`. Local safe Jekyll build, 17 responsive viewports including Fold6 simulations and 1440×600 sticky behavior, keyboard/text zoom, seven-width dropdown placement/dismissal tests, and all eight available PDF/DOCX downloads passed. Physical-device testing remains pending. Production configuration is unchanged. Staging run: [36781743537](https://github.com/johnapaz/johnapaz-staging/actions/runs/36781743537). HTTPS remains under #28.
+
+
+## Current control and spacing direction — September 30, 2026
+
+John clarified that pill labels meant badges and prefers Bootstrap-style continuity. This supersedes earlier all-pill navigation and the Material-inspired control exploration. Remove J.Paz from the toolbar, Clear Communication from the introduction, and the separate Professional overview action. Keep text navigation and compact joined Resume/Portfolio button-style dropdowns, with consistent icon-only social actions.
+
+Each file has separate small pill badges for actual file type and MM/DD/YY version date, with hover text and accessible label Updated: {date}. Dates reflect dated document versions, not later Drive-copy timestamps. Preserve Combined packet disclosure and Pending speaker resume state.
+
+Spacing proposal for review: shared centered 1200px page container, 20–32px inner gutters, 32–48px desktop column gap, narrower introduction, 64px avatar and slightly smaller identity/welcome type. Mobile stacks normally with 44px interaction targets. Use Bootstrap button/badge/spacing conventions within existing Jekyll styles; a global Bootstrap import is not a settled requirement.
+
+Implemented on v2 in d01d25a408f22c9fd4f2663c8e7c81eb6e73397d. Safe build, 17 responsive sizes including Galaxy Z Fold 6, sticky/keyboard/text zoom, and seven-width dropdown/download/badge checks passed. Physical-device verification remains pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36786154327 . Grid grouping/order, final tokens, and Work wording remain open. Production configuration unchanged; HTTPS remains under #28.
