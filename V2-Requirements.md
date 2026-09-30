@@ -80,3 +80,14 @@ Establish staging (#25) before v2 implementation. Deliver an isolated responsive
 - [#27 — Resume downloads](https://github.com/johnapaz/johnapaz.github.io/issues/27)
 
 The wiki records requirements and decisions for contributors and AI sessions. Executable configuration belongs in the source repository; public project entries explain the choices and lessons.
+
+
+## Responsive review requirements
+Galaxy Z Fold series is a required design/test class, with **Galaxy Z Fold6** the priority. Retain cover-screen and unfolded layouts, portrait/landscape, narrow split-window sizes, and opening/closing viewport transitions in future page reviews. Distinguish CSS viewport simulations from physical-device tests; Samsung Internet and Chrome on a physical Fold6 still need verification.
+
+## First homepage prototype — September 30, 2026
+Implemented on `v2` using the existing Jekyll/Editorial foundation, dedicated homepage layout/includes/Sass, exact introduction copy, persistent navigation, square cards, mobile stacking, and professional overview/PDF access. The updated canyon palette direction is applied; final roles, typography, card grouping/order/imagery, and Work label remain provisional. Threads is marked link pending until its profile URL is confirmed. Existing March 2025 downloads remain pending refresh under #27.
+
+Local safe Jekyll build and staging checks passed for 21 HTML pages. Chromium checks passed at 17 viewport sizes, including Fold-series/Fold6 cover and unfolded portrait/landscape simulations; same-page folding/resizing, keyboard skip navigation, 200% text sizing overflow, and local destinations/assets passed. Local Ruby 3.2 needed scratch-only legacy compatibility helpers; unchanged Ruby 2.7 CI remains the canonical dependency check. No physical-device or secure live-preview claim.
+
+[Prototype choices, validation matrix, and screenshots](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-homepage-prototype.md). Writing temporarily targets the homepage grid; Work opens the current web overview and About the existing personal story. Review these prototype choices before extending other pages. Production publishing configuration is unchanged; staging HTTPS remains pending under [#28](https://github.com/johnapaz/johnapaz.github.io/issues/28).
