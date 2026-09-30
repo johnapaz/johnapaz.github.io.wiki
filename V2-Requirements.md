@@ -49,10 +49,23 @@ Journal-style imagery may be explored later and is not part of the initial commi
 - Supporting pages: search results, contact, and 404 recovery.
 - Useful guides should identify scope and when instructions were last reviewed.
 
+## Prototype color direction (September 30, 2026)
+Use the canyon-inspired palette for the first homepage prototype. This is an accepted direction to test in context, with final color tokens and usage subject to visual and accessibility review.
+
+| Swatch | Hex | Initial role |
+| --- | --- | --- |
+| Pale sand | `#F2D8A8` | Light page background |
+| Muted taupe | `#92795D` | Secondary surfaces or restrained details |
+| Warm stone | `#BEA17F` | Content card or section surfaces |
+| Deep espresso | `#2B1605` | Primary text and dark contrast |
+| Rust brown | `#754116` | Links and small accents |
+
+Keep the introduction blended into the page background. Check text and interactive contrast, hover/focus states, and mobile readability in the working prototype before settling exact combinations. The palette comes from the supplied canyon image; typography, grid organization, imagery, and the Work label remain open.
+
 ## References and open decisions
 References: johnapaz-concepts.pptx and supplied Baleon/Nomod screenshots. Baleon defines initial homepage structure and scrolling; Nomod informs About/search; Journal is a possible later image treatment.
 
-Earlier compact homepage concepts were rejected as too busy. Platform/theme, typography, palette, final imagery, Work label, homepage grid organization, and content selection are not locked. Assistant-proposed placeholder headlines and grouping are not approved requirements.
+Earlier compact homepage concepts were rejected as too busy. Platform/theme, typography, final palette application, final imagery, Work label, homepage grid organization, and content selection are not locked. Assistant-proposed placeholder headlines and grouping are not approved requirements.
 
 ## First implementation milestone
 **V2 — Responsive homepage prototype**
