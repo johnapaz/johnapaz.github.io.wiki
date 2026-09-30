@@ -91,3 +91,12 @@ Implemented on `v2` using the existing Jekyll/Editorial foundation, dedicated ho
 Local safe Jekyll build and staging checks passed for 21 HTML pages. Chromium checks passed at 17 viewport sizes, including Fold-series/Fold6 cover and unfolded portrait/landscape simulations; same-page folding/resizing, keyboard skip navigation, 200% text sizing overflow, and local destinations/assets passed. Local Ruby 3.2 needed scratch-only legacy compatibility helpers; unchanged Ruby 2.7 CI remains the canonical dependency check. No physical-device or secure live-preview claim.
 
 [Prototype choices, validation matrix, and screenshots](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-homepage-prototype.md). Writing temporarily targets the homepage grid; Work opens the current web overview and About the existing personal story. Review these prototype choices before extending other pages. Production publishing configuration is unchanged; staging HTTPS remains pending under [#28](https://github.com/johnapaz/johnapaz.github.io/issues/28).
+
+
+## Review refinements and staging publication — September 30, 2026
+
+John requested that “Curious, Creative, Clever” fit on one line, that the desktop name be larger, and that the page use a lighter background without becoming white. The prototype now keeps the C3 heading on one line with responsive sizing, enlarges “John A. Paz” on desktop, and uses pale sand `#F8EBD3` for the page background. This supersedes the earlier stacked headline and darker background treatment; final palette roles remain open for review.
+
+Source commit `f7ae2fb6c56113900570046ece7be61d78d2a8d2` on `v2` was published by [successful staging run 36777555447](https://github.com/johnapaz/johnapaz-staging/actions/runs/36777555447). The live HTTP `build-info.json` independently confirms this commit. The canonical Ruby 2.7 staging build and 21-page staging checks passed. Local responsive checks passed at 17 viewport sizes, including representative Galaxy Z Fold 6 cover, unfolded, landscape, and resize-transition layouts; physical-device verification remains pending.
+
+The current preview is [http://staging.johnapaz.com/](http://staging.johnapaz.com/). HTTPS still fails certificate hostname validation and remains tracked in issue #28. No certificate warning was bypassed. Production publishing configuration is unchanged.
