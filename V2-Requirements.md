@@ -109,3 +109,16 @@ John requested a compact toolbar without a divider, less space above the body, c
 Implemented in `227162fba514aa6bccba3778e8b049b8a4f5b091` on `v2`: centered primary navigation, reduced toolbar/body padding, Georgia italic C3 headline, closely paired supporting line, condensed welcome/social spacing, bundled social icons and inline Threads @ symbol, equal card text-section heights/padding and reserved title rows. Centering and the specific serif font remain prototype choices for visual review. Card grouping/order and final design tokens remain open.
 
 Safe local Jekyll build and 17 viewport checks passed, including Fold 6 cover/unfolded layouts and resize transitions. Physical device verification remains pending. Staging publication initiated in run [36779508096](https://github.com/johnapaz/johnapaz-staging/actions/runs/36779508096); confirm its result before treating this revision as live. Production configuration remains unchanged; HTTPS remains under #28.
+
+
+## Pills, downloads, and tile proportions — September 30, 2026
+
+John prefers standard-size pill links. Use icon-only two-tone social links, with accessible names; remove the visible “A few things to explore” heading. The toolbar download control reads **Resume | Portfolio**, with two dropdowns. Choosing an available document downloads it directly; each option carries a small actual file-type badge.
+
+Resume categories: Developer/API Tech Writer; Knowledge Manager; Content Designer; People Leader; Public Speaker/Presenter. Portfolio categories: Developer Documentation Samples; Technical Writing Samples; Content Design Samples; Coding/Automation Samples. Use latest matching dated versions from Drive, copied intact to same-origin site assets for direct downloads, without changing Drive sharing. Speaker/Presenter has no matching dedicated resume located and is visibly Pending. Developer and coding samples currently use the same September 2026 packet, labelled Combined packet; dedicated files can replace it later. [Exact selected source versions and mappings](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-homepage-prototype.md#drive-download-mappings).
+
+**Superseding tile requirement:** image/artwork is **80%** of the square tile; metadata is **20%**. The article title is the focal point within metadata, with much smaller category text. Keep the tile face compact; descriptions may remain available to assistive technology. This overrides earlier fixed metadata-height/10% interpretations.
+
+Desktop introduction stickiness must work in ordinary shorter desktop windows too. The earlier 760px height exception was too broad. Current compact prototype stays sticky above 450px viewport height and scrolls at exceptionally short heights to keep links reachable. Mobile/stacked introduction scrolls normally.
+
+Implemented in `c60c8182b7c9b28db307e06d8a342c4028af8c09` on `v2`. Local safe Jekyll build, 17 responsive viewports including Fold6 simulations and 1440×600 sticky behavior, keyboard/text zoom, seven-width dropdown placement/dismissal tests, and all eight available PDF/DOCX downloads passed. Physical-device testing remains pending. Production configuration is unchanged. Staging run: [36781743537](https://github.com/johnapaz/johnapaz-staging/actions/runs/36781743537). HTTPS remains under #28.
