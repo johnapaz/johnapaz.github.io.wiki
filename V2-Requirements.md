@@ -133,3 +133,14 @@ Each file has separate small pill badges for actual file type and MM/DD/YY versi
 Spacing proposal for review: shared centered 1200px page container, 20–32px inner gutters, 32–48px desktop column gap, narrower introduction, 64px avatar and slightly smaller identity/welcome type. Mobile stacks normally with 44px interaction targets. Use Bootstrap button/badge/spacing conventions within existing Jekyll styles; a global Bootstrap import is not a settled requirement.
 
 Implemented on v2 in d01d25a408f22c9fd4f2663c8e7c81eb6e73397d. Safe build, 17 responsive sizes including Galaxy Z Fold 6, sticky/keyboard/text zoom, and seven-width dropdown/download/badge checks passed. Physical-device verification remains pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36786154327 . Grid grouping/order, final tokens, and Work wording remain open. Production configuration unchanged; HTTPS remains under #28.
+
+
+## Bootstrap button groups and single-line download rows — September 30, 2026
+
+John requested proper button groups, SVG chevrons instead of arrow characters, smaller right-aligned Resume/Portfolio controls, centered social icons, and single-line download items. Implemented in e903433b0d3f7474b35117506b0ff6ad130bd1a8 on v2.
+
+The homepage now loads a locally vendored, homepage-scoped subset of official Bootstrap 5.3.8 button/group/dropdown CSS with its MIT license. Primary page links and social icons use connected outlined groups; Resume/Portfolio use a compact solid button group, real button toggles and inline SVG chevrons. No global Bootstrap reset or legacy-page/theme replacement.
+
+Download label, type and date badges occupy one line. Desktop menus fit full labels; narrow viewports use ellipsis with complete accessible labels/hover titles. Combined-packet context remains accessible and in the option hover title. Menus support arrow keys, Escape focus restoration, click/focus dismissal and exclusive open state. Touch layouts keep 44px interaction targets.
+
+Safe Jekyll build, 17 responsive viewport checks including Fold 6, seven-width single-line/download/date/icon-group checks, desktop right alignment and touch/keyboard behavior passed. Physical-device review remains pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36788486837 . Production configuration unchanged; HTTPS remains #28. Grid order, final visual tokens and Work wording remain open.
