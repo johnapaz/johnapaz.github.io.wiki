@@ -144,3 +144,12 @@ The homepage now loads a locally vendored, homepage-scoped subset of official Bo
 Download label, type and date badges occupy one line. Desktop menus fit full labels; narrow viewports use ellipsis with complete accessible labels/hover titles. Combined-packet context remains accessible and in the option hover title. Menus support arrow keys, Escape focus restoration, click/focus dismissal and exclusive open state. Touch layouts keep 44px interaction targets.
 
 Safe Jekyll build, 17 responsive viewport checks including Fold 6, seven-width single-line/download/date/icon-group checks, desktop right alignment and touch/keyboard behavior passed. Physical-device review remains pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36788486837 . Production configuration unchanged; HTTPS remains #28. Grid order, final visual tokens and Work wording remain open.
+
+
+## Centered navigation and borderless Bootstrap social icons — September 30, 2026
+
+John requested narrower dropdowns, primary navigation centered against the page, and borderless two-tone social icons from Bootstrap Icons. This supersedes the previous left-anchored page links and outlined social group.
+
+Implemented in v2 commit 6e9f6440b370f162ae480887d476c3cbf302f440: 390px maximum dropdown width (previously 460px), navigation centered independently of right-aligned downloads, and locally included official Bootstrap Icons 1.13.1 SVGs for Threads, Instagram, LinkedIn and GitHub, with MIT license. Social links use pale-sand circular surfaces and rust glyphs, with no borders/dividers. The group centers beneath the welcome text width rather than the wider introduction column. Homepage Font Awesome loading is removed.
+
+Safe Jekyll build and 17 responsive viewport checks passed, including Fold6 simulations, sticky behavior, keyboard/text zoom and overflow. Seven-width checks confirm page-centered navigation, welcome-centered socials, borderless surfaces, four Bootstrap SVGs, narrow menus, single-line rows, badges and eight downloads. Physical-device checks remain pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36789709854 . Production unchanged; HTTPS remains #28. Final tokens and content ordering remain review choices.
