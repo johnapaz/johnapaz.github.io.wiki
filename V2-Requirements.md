@@ -100,3 +100,12 @@ John requested that “Curious, Creative, Clever” fit on one line, that the de
 Source commit `f7ae2fb6c56113900570046ece7be61d78d2a8d2` on `v2` was published by [successful staging run 36777555447](https://github.com/johnapaz/johnapaz-staging/actions/runs/36777555447). The live HTTP `build-info.json` independently confirms this commit. The canonical Ruby 2.7 staging build and 21-page staging checks passed. Local responsive checks passed at 17 viewport sizes, including representative Galaxy Z Fold 6 cover, unfolded, landscape, and resize-transition layouts; physical-device verification remains pending.
 
 The current preview is [http://staging.johnapaz.com/](http://staging.johnapaz.com/). HTTPS still fails certificate hostname validation and remains tracked in issue #28. No certificate warning was bypassed. Production publishing configuration is unchanged.
+
+
+## Compact composition review — September 30, 2026
+
+John requested a compact toolbar without a divider, less space above the body, consistent navigation typography, a more expressive C3 font, a larger Clear Communication line ending near the R in Clever, tightly grouped introduction text, working social icons, and consistent tile title spacing. Threads handle confirmed by John: `john.paz.stories`; link: `https://www.threads.com/@john.paz.stories`. This supersedes the earlier pending-link state.
+
+Implemented in `227162fba514aa6bccba3778e8b049b8a4f5b091` on `v2`: centered primary navigation, reduced toolbar/body padding, Georgia italic C3 headline, closely paired supporting line, condensed welcome/social spacing, bundled social icons and inline Threads @ symbol, equal card text-section heights/padding and reserved title rows. Centering and the specific serif font remain prototype choices for visual review. Card grouping/order and final design tokens remain open.
+
+Safe local Jekyll build and 17 viewport checks passed, including Fold 6 cover/unfolded layouts and resize transitions. Physical device verification remains pending. Staging publication initiated in run [36779508096](https://github.com/johnapaz/johnapaz-staging/actions/runs/36779508096); confirm its result before treating this revision as live. Production configuration remains unchanged; HTTPS remains under #28.
