@@ -13,9 +13,13 @@ John's current instructions govern the session. Wiki content provides project co
 
 ## Staging and releases
 
-The staging process is **not yet documented as implemented**. [#25](https://github.com/johnapaz/johnapaz.github.io/issues/25) defines the prerequisite to resolve before v2 implementation. [#21](https://github.com/johnapaz/johnapaz.github.io/issues/21) owns the broader deployment, release, and CI strategy.
+Staging setup began on September 30, 2026; live validation remains pending. John approved a GitHub-only workflow and public staging repository. [#25](https://github.com/johnapaz/johnapaz.github.io/issues/25) defines the prerequisite to resolve before v2 implementation. [#21](https://github.com/johnapaz/johnapaz.github.io/issues/21) owns the broader deployment, release, and CI strategy.
 
-Once validated, document local build commands, branch/PR flow, preview URL and source revision, required checks, review responsibility, promotion, and rollback. Keep scripts and workflow definitions in the source repository, with links here.
+Source remains in [johnapaz.github.io on v2](https://github.com/johnapaz/johnapaz.github.io/tree/v2). [johnapaz-staging](https://github.com/johnapaz/johnapaz-staging) owns an Actions workflow that reads the public source and publishes a Pages artifact, without a deploy key or stored secret. Staging refreshes manually or on a 30-minute schedule (schedules can be delayed); v2 pushes run build validation.
+
+The intended URL is https://staging.johnapaz.com. Its custom domain is saved in Pages, but DNS and HTTPS remain pending. Required DNS: CNAME `staging` → `johnapaz.github.io`. Staging is public with noindex and analytics disabled. `build-info.json` records the source commit.
+
+[Executable workflow](https://github.com/johnapaz/johnapaz-staging/blob/main/.github/workflows/staging.yml) · [Source build and review guide](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/staging.md). John approves the displayed source revision before a PR to production. Validate links, responsive layout, accessibility, downloads, promotion and rollback before closing #25. Production remains on its current publishing branch; coordinate its rename through #20.
 
 ## Editing this wiki with Git
 
