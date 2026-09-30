@@ -153,3 +153,12 @@ John requested narrower dropdowns, primary navigation centered against the page,
 Implemented in v2 commit 6e9f6440b370f162ae480887d476c3cbf302f440: 390px maximum dropdown width (previously 460px), navigation centered independently of right-aligned downloads, and locally included official Bootstrap Icons 1.13.1 SVGs for Threads, Instagram, LinkedIn and GitHub, with MIT license. Social links use pale-sand circular surfaces and rust glyphs, with no borders/dividers. The group centers beneath the welcome text width rather than the wider introduction column. Homepage Font Awesome loading is removed.
 
 Safe Jekyll build and 17 responsive viewport checks passed, including Fold6 simulations, sticky behavior, keyboard/text zoom and overflow. Seven-width checks confirm page-centered navigation, welcome-centered socials, borderless surfaces, four Bootstrap SVGs, narrow menus, single-line rows, badges and eight downloads. Physical-device checks remain pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36789709854 . Production unchanged; HTTPS remains #28. Final tokens and content ordering remain review choices.
+
+
+## Plain text navbar, left socials and corrected corners — September 30, 2026
+
+John requested no navbar borders, just text; left-align the social icons again; and make download button corners consistent. This supersedes outlined primary navigation and centered social alignment.
+
+Implemented in v2 db73fcb91d8c77968fdf1e00049e159481ad9c0c: plain page-centered text navigation with current-page weight, left-aligned borderless two-tone Bootstrap social icons, and Resume/Portfolio rounding only the group’s outer corners at 4px. The square right edge seen in the screenshot came from a Bootstrap nested-group selector overriding the custom radius; corrected specificity now yields matching corners.
+
+Safe Jekyll build, 17 responsive sizes including Fold6, and seven-width checks passed for exact corner values, zero nav/social borders, social left alignment, navigation centering, menus/badges and eight downloads. Physical-device testing remains pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36790737979 . Production unchanged; HTTPS remains #28.
