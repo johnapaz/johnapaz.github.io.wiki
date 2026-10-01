@@ -1,4 +1,4 @@
-Last updated: September 30, 2026.
+Last updated: October 1, 2026.
 
 ## Purpose and principles
 Share what John knows, document what he makes, and help people find reasons to work with him. Support professional opportunities, useful guides, writing, speaking, and experiments. The site should remain useful outside a job hunt and accommodate interests beyond the tech industry.
@@ -20,7 +20,7 @@ Reference: https://baleon.netlify.app/
 - Persistent left introduction while content on the right scrolls, matching Baleon.
 - One normal page scrollbar, without a separate scrolling pane.
 - The left introduction shares the main background, with no enclosing panel or divider.
-- Spacious square grids on the right. Content selection, grouping, ordering, and final tile details remain open.
+- Six rectangular section tiles on the right, in the approved order below. At typical desktop sizes, the last row straddles the fold.
 - On mobile, the introduction appears above the content and scrolls normally.
 
 ### Exact sidebar content
@@ -31,7 +31,7 @@ Circular avatar, with two lines to its right:
 
 Large headline: **Curious, Creative, Clever**
 
-Smaller supporting line: **Clear Communication**
+The smaller supporting line Clear Communication was removed during the September 30 review. Preserve the current condensed introduction.
 
 Welcome paragraph:
 > Welcome to the online home for my projects. Here you can review my work, read my writing, or learn how to do something new. I love hearing from you, get in touch!
@@ -162,3 +162,22 @@ John requested no navbar borders, just text; left-align the social icons again; 
 Implemented in v2 db73fcb91d8c77968fdf1e00049e159481ad9c0c: plain page-centered text navigation with current-page weight, left-aligned borderless two-tone Bootstrap social icons, and Resume/Portfolio rounding only the group’s outer corners at 4px. The square right edge seen in the screenshot came from a Bootstrap nested-group selector overriding the custom radius; corrected specificity now yields matching corners.
 
 Safe Jekyll build, 17 responsive sizes including Fold6, and seven-width checks passed for exact corner values, zero nav/social borders, social left alignment, navigation centering, menus/badges and eight downloads. Physical-device testing remains pending. Staging run: https://github.com/johnapaz/johnapaz-staging/actions/runs/36790737979 . Production unchanged; HTTPS remains #28.
+
+
+## Accepted landing-screen decisions — October 1, 2026
+
+This section supersedes the earlier square-image/80–20 card requirements and provisional homepage content ordering. Preserve the current introduction and toolbar: plain centered text navigation, right-aligned joined Resume/Portfolio downloads, and left-aligned two-tone Bootstrap social icons.
+
+| Row | Left | Right |
+| --- | --- | --- |
+| 1 | About Me | My Blog |
+| 2 | Resume & Portfolio | Code & Projects |
+| 3 | Guides & Articles | Talks & Presentations |
+
+Use six rectangular whole-tile links with one cohesive canyon gradient, pale sand (#F2D8A8) to warm stone (#BEA17F), complementary deep espresso (#2B1605) labels, and the existing curvy Georgia bold italic font. Hover subtly changes color and lifts 3px over 200ms. Keyboard focus provides equivalent feedback plus a visible outline; reduced motion disables movement and transitions.
+
+At typical desktop sizes, the final two tiles should be approximately half above and half below the fold. Mobile stacks naturally without forcing this proportion. Retain the Galaxy Z Fold6 review requirements. Search is explicitly deferred (#26); no inactive search bar in this landing-screen scope. Admin implementation remains #31.
+
+Implemented on the isolated landing-screen-tiles branch in [PR #33](https://github.com/johnapaz/johnapaz.github.io/pull/33), based on v2. [Implementation notes and destination mappings](https://github.com/johnapaz/johnapaz.github.io/blob/landing-screen-tiles/docs/v2-homepage-prototype.md#final-landing-screen-direction--october-1-2026). Reuse existing published pages, the existing Medium blog profile and the Confluence toolkit repository while dedicated v2 section pages remain later work.
+
+The canonical safe Jekyll build and staging checker passed for commit 39ebffdf7f2c17cf38cfcc10f1b455af38f99fbd in [CI run 36939391590](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36939391590). Local label/order, HTML escaping, Liquid rendering, Sass compilation, internal permalink declarations and contrast checks passed. Browser/Fold6 visual review remains pending. PR #33 is not a staging or production deployment.
