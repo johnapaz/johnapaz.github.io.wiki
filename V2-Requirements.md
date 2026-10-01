@@ -186,3 +186,14 @@ The canonical safe Jekyll build and staging checker passed for commit 39ebffdf7f
 ## Palette and hover clarification — October 1, 2026
 
 John clarified that the gradient is the progression between solid tile colors, like a palette, not within each tile. Every tile has its own shaded hover reflection. The corrected implementation derives each hover color by darkening its own background by 4 percentage points of HSL lightness; all six normal/hover text combinations pass WCAG AA. Desktop tiles are about 11% shorter; tablet/mobile tiles also shorten. Remove the hover-device media gate while preserving keyboard focus and reduced-motion feedback. Corrected on PR #33 in commit 6051fb60d4607ab2c56ccb5a849088feb4050565, queued for staging review before merging v2. Browser screenshot remains blocked by staging certificate mismatch (#28). Dark/Darker themes are tracked separately in #34.
+
+
+## Soft raised section tiles and featured content — October 1, 2026
+
+John confirmed: **keep the six section tiles above and feature content below the six section tiles**. Preserve their approved order and the current introduction/toolbar. Use closely related lighter canyon shades, all with dark espresso labels, shallow drop shadows and a faint top highlight. The feel should be subtle, touchable and raised, inspired by Material design while retaining Bootstrap-style controls. Each hover shades that tile's own color and gently increases elevation; honor keyboard focus and reduced motion.
+
+This supersedes the earlier high-contrast palette and hover amounts. Current prototype shades: #F4DFC0, #F0D9B9, #ECD3B1, #E7CCAA, #E2C6A3, #DDBF9C. Hover darkens the tile by 2 HSL lightness points and lifts 2px. Exact visual tuning remains subject to review.
+
+Below the six section tiles, add a restrained Bootstrap-style separator with breathing room, followed by **three rows of three compact featured-content cards on desktop**. Use two columns on tablet and one on narrow mobile. Keep titles readable and allow wrapping. The initial nine items reuse existing published writing, a guide, the automation toolkit and a talk; this is a reviewable selection, not a claim of latest content. Selection/order lives in _data/home.yml. Featured cards complement rather than replace the six navigation tiles. No third-party embedded widgets.
+
+Implemented in PR #33 on landing-screen-tiles, commit 74e4a391397914f9d3f8dcd09aff26296e17eeb1. Local Liquid rendering, 6+9 item counts, image existence, Sass compilation and normal/hover contrast passed; CI and staging publication are running. Review staging before merging v2. Search remains #26; Dark/Darker themes remain #34. Previous dated sections are development history, not competing current requirements.
