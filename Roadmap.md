@@ -6,12 +6,13 @@ Last updated: October 1, 2026. This is a sequence of work, not a committed deliv
 
 ## Current milestone and next sequence — October 1, 2026
 
-Home, professional Work, Writing/Blog and About are integrated into v2 and verified live on staging at 6ae0fcef2b773d1d44a8af088e3e7b9659d59d0a, deployment run 36954759309. Recent page branch histories and the approved README are reconciled. [About preview](https://staging.johnapaz.com/about/) · [Current requirements and evidence](V2-Requirements).
+Home, professional Work, Writing/Blog and About are integrated into v2 and verified live on staging at 5e10095de0ec0ab6131e7ad0cb24b6598f19887b, deployment run 36956446527. Recent page branch histories and the approved README are reconciled. [About preview](https://staging.johnapaz.com/about/) · [Current requirements and evidence](V2-Requirements).
 
-1. Review About personal copy/imagery as needed (#36); implementation and integration are complete.
-2. Proper site-wide search (#26) is the next implementation workstream; the earlier deferral is lifted.
-3. Toolbar design dive (#38), preserving existing functionality while refining visual hierarchy and responsive fit.
-4. Final content, links, accessibility, mobile/Fold6, metadata, operations and release/rollback checks against the launch requirements, then a separately approved production promotion.
+About #36 is approved and closed as completed after John’s final sports and comedy copy revisions. The requested replacements are verified live; canonical CI and staging deployment passed.
+
+1. Proper site-wide search (#26) is the next implementation workstream; the earlier deferral is lifted.
+2. Toolbar design dive (#38), preserving existing functionality while refining visual hierarchy and responsive fit.
+3. Final content, links, accessibility, mobile/Fold6, metadata, operations and release/rollback checks against the launch requirements, then a separately approved production promotion.
 
 No launch date is committed. Physical-device review remains pending. Older dated queue recommendations below are history; this sequence is current.
 
