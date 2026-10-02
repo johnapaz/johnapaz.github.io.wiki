@@ -1,10 +1,16 @@
 Last updated: October 1, 2026.
 
+## About approved and completed — October 1, 2026
+
+John approved the About page and requested two final copy changes, now committed to `v2` at `5e10095de0ec0ab6131e7ad0cb24b6598f19887b`: sports now describes attending games around the world, including the World Cup, and years coaching his kids; comedy now connects creating, practicing and delivering work presentations with jokes to trying stand-up after getting laughs at tech conferences. The UCF-playing paragraph and cheeky athletic-speed joke are removed. The single-column layout and arms-crossed splash photograph are retained. About #36 is complete at John’s request.
+
+Canonical build [36956240938](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36956240938) passed. Staging deployment [36956446527](https://github.com/johnapaz/johnapaz-staging/actions/runs/36956446527) passed. Live build-info independently confirms `v2` at this exact commit; browser verification confirms both replacement paragraphs and absence of the removed copy. [Live About](https://staging.johnapaz.com/about/). Broader physical-device and launch checks remain in the release workstream. Next: site-wide search #26, then toolbar design #38.
+
 ## About and recent branch integration — October 1, 2026
 
 Implemented [About #36](https://github.com/johnapaz/johnapaz.github.io/issues/36) in [PR #37](https://github.com/johnapaz/johnapaz.github.io/pull/37), merged into v2 at 5fbef539759b2f19406f1bbae849311315ed7bc5. The subsequent README merge, 6ae0fcef2b773d1d44a8af088e3e7b9659d59d0a, is the current staging source revision.
 
-- /about/ is a single-column page: introduction, arms-crossed splash photograph, readable personal narrative and a simple contact footer. Covers interests, pre-Atlassian life, Australia, creative writing, comedy, gardening and football/soccer. Copy is an editorial draft for John's review; relocation dates are not invented.
+- /about/ is a single-column page: introduction, arms-crossed splash photograph, readable personal narrative and a simple contact footer. Covers interests, pre-Atlassian life, Australia, creative writing, comedy, gardening and football/soccer. John approved the personal copy after the final edits recorded above; relocation dates are not invented.
 - Exact source photo: assets/images/John-splash-1.png. Full pose retained in responsive 480/736px WebP exports (30/54 KB versus the original 650 KB), with intrinsic dimensions and descriptive alt text.
 - Biography is grounded in John's published January 2019 non-techies essay. Preserve /my-story/ speaking material and featured-talk link. Navigation and About Me tile now reach /about/. Removed the duplicate root theme stub competing for /about/.
 - Landing-screen-tiles, professional-overview-preview, and about-page-preview are all ancestors of v2. Writing/Blog is integrated in dfcc846. The recent production README is also merged into v2; old Ver2/docu experiments and Dependabot are outside this recent page-work integration.
