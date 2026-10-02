@@ -1,5 +1,9 @@
 # Development journal
 
+## Final integrated résumé and Education staging verification — October 1, 2026
+
+v2 at `4bd9d60ebe07493902e3ac1b5e01faca1f9bfbc3` is live on staging. Canonical build and Pages deployment [36959030691](https://github.com/johnapaz/johnapaz-staging/actions/runs/36959030691) passed. Live build-info confirms the exact v2 revision. Browser verification confirms the dedicated Education heading, loaded official UCF mark, university name, Class of 2008, Bachelor of Arts in English and Technical Writing Track. The résumé enhancement from PR #40 is integrated. Requirements, Decision Log, Journal and Roadmap updates were independently fetched and compared with the prepared pages. Staging remains set to v2. Physical Fold6 review and production promotion remain separate release checks.
+
 ## Approved résumé storytelling — October 1, 2026
 
 John approved the reviewed résumé prototype (“Love it, make it happen”) and authorized integration and wiki updates. [PR #40](https://github.com/johnapaz/johnapaz.github.io/pull/40) is merged into `v2` at `7b04338ababbfae33ed22cf80f223b7f4fa0811f`. Reviewed feature revision: `f645c66efcd49909e2abf10c6dc1b62716e9df60`. Staging selection is restored to `v2`. Education is a dedicated section with equivalent heading weight, an official UCF stacked black mark, University of Central Florida, Class of 2008, Bachelor of Arts in English and Technical Writing Track; committed at `4bd9d60ebe07493902e3ac1b5e01faca1f9bfbc3` following John’s request to give the degree appropriate prominence.
