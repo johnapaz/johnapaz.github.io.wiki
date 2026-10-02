@@ -303,3 +303,10 @@ John approved the reviewed professional overview and authorized its feature-bran
 Committed on [professional-overview-preview](https://github.com/johnapaz/johnapaz.github.io/tree/professional-overview-preview), commit `fc60f9beea5de8281e632151eb57d5536e2d0ae9`. [Implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/professional-overview-preview/docs/v2-professional-overview.md). John reviewed the in-conversation preview; this is not a staging or production publication. Local Liquid/Sass, copy, downloads, anchors, JS syntax and whitespace checks passed. Canonical Jekyll/CI, full browser/Fold6 matrix, integration with the latest homepage branch and staging verification remain under #35. The branch starts from `6051fb6`; preserve newer homepage revisions during integration. Dark/Darker remains #34; search remains deferred #26.
 
 Next page recommendation: Writing index + simple article template, then About; dedicated project/talk pages follow as content warrants.
+
+
+## Coding/Projects and Talks/Media — October 1, 2026
+
+John requested completing the remaining portfolio hubs. Coding and Projects use paired views consistent with Articles/Blog: repository tiles and a single-column project story view. Talks & Presentations pairs with Podcasts, Interviews & Press. Keep the shared design and toolbar, compact collapsed discovery, category/technology filtering, sorting, pagination, and usable no-JavaScript links. Preserve `/presentations/` and `/my-story/`; correct duplicate/mislinked records and identify unavailable recordings honestly. Ground claims in the published portfolio, repositories, and host pages; retain original tool outcomes vs reconstruction provenance.
+
+Implemented in [PR #42](https://github.com/johnapaz/johnapaz.github.io/pull/42), integrated into v2 and verified on staging. [Design, sources, maintenance, exact deployment, and limits](Coding-Projects-and-Speaking-Archive). Next queue remains search #26, then toolbar #38; physical Fold6 review is still a release check.
