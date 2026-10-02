@@ -50,3 +50,17 @@ Record consequential choices with their date, status, rationale, alternatives, a
 - **Consequences / affected requirements:**
 - **Evidence:** Issue, commit, prototype, or user approval.
 - **Supersedes / superseded by:** If applicable.
+
+
+## D005 — Use the résumé as an explorable, shareable work story
+
+- **Date:** October 1, 2026
+- **Status:** Accepted and integrated into v2
+- **Decision:** Enrich the existing résumé rows with grounded impact statements, industry/team context, interactive work/tool badges and expandable details. Keep chronology as the default and offer work-type and industry grouping, with URL-persistent filters and Copy view link.
+- **Rationale:** Help hiring readers recognize relevant problem-solving experience quickly and send a focused, persistent view to colleagues or managers.
+- **Alternatives:** A logo wall alone would identify brands without explaining the work. Replacing the accepted desktop layout with a new card grid would discard spacing John explicitly wanted to retain.
+- **Consequences:** Preserve the canyon design language and existing desktop spacing. Use a stacked mobile timeline. Six recent roles remain the default; three earlier examples surface on demand or through filters. Keep claims grounded in the résumé and saved LinkedIn export. Physical Fold6 validation remains part of release review.
+- **Evidence:** John's prototype request and approval; [PR #40](https://github.com/johnapaz/johnapaz.github.io/pull/40), v2 merge `7b04338ababbfae33ed22cf80f223b7f4fa0811f`; [requirements and validation](V2-Requirements#approved-résumé-storytelling--october-1-2026).
+
+
+John’s subsequent Education refinement is implemented at `4bd9d60ebe07493902e3ac1b5e01faca1f9bfbc3`: dedicated section, official UCF mark, complete degree/track, Class of 2008, and desktop/mobile layout.
