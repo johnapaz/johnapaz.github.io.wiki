@@ -6,11 +6,13 @@ Last updated: October 1, 2026. This is a sequence of work, not a committed deliv
 
 ## Current milestone and next sequence — October 1, 2026
 
-Home, professional Work, Writing/Blog and About are integrated into v2. The approved résumé storytelling enhancement is now also integrated through [PR #40](https://github.com/johnapaz/johnapaz.github.io/pull/40), merge `7b04338ababbfae33ed22cf80f223b7f4fa0811f`. Staging follows `v2` again. Education is a dedicated section with equivalent heading weight, an official UCF stacked black mark, University of Central Florida, Class of 2008, Bachelor of Arts in English and Technical Writing Track; committed at `4bd9d60ebe07493902e3ac1b5e01faca1f9bfbc3` following John’s request to give the degree appropriate prominence. Earlier revision/deployment records below are historical. [Résumé review](https://staging.johnapaz.com/resume/#experience) · [Current requirements and evidence](V2-Requirements).
+Home, professional Work, Writing/Blog, About, Coding/Projects, and Talks/Media are integrated into v2. The approved résumé storytelling enhancement is now also integrated through [PR #40](https://github.com/johnapaz/johnapaz.github.io/pull/40), merge `7b04338ababbfae33ed22cf80f223b7f4fa0811f`. Staging follows `v2` again. Education is a dedicated section with equivalent heading weight, an official UCF stacked black mark, University of Central Florida, Class of 2008, Bachelor of Arts in English and Technical Writing Track; committed at `4bd9d60ebe07493902e3ac1b5e01faca1f9bfbc3` following John’s request to give the degree appropriate prominence. Earlier revision/deployment records below are historical. [Résumé review](https://staging.johnapaz.com/resume/#experience) · [Current requirements and evidence](V2-Requirements).
 
 Résumé enhancement is complete for the approved scope: stronger sourced accomplishments, work/tool badges, industry/team cues, expandable earlier experience and details, three views, and four URL-persistent filter facets. Feature CI/deployment and deployed desktop interaction checks passed. Mobile implementation is present; physical Fold6 visual confirmation remains a release check.
 
 About #36 remains completed after John's final sports and comedy revisions. Recent page branch histories and the approved README are reconciled.
+
+Coding/Projects and the recovered Talks/Media archive are complete in [PR #42](https://github.com/johnapaz/johnapaz.github.io/pull/42), merge `149dc742e3b3868f5b02e8b7cb48b0975b6d39b2`. The archive contains 16 speaking/slide records and seven media records; sources, unavailable recordings, provenance, and validation are documented in [Coding Projects and Speaking Archive](Coding-Projects-and-Speaking-Archive). Staging publication of the integrated revision is underway.
 
 1. Proper site-wide search (#26).
 2. Toolbar design dive (#38), preserving existing functionality while refining hierarchy and responsive fit.
