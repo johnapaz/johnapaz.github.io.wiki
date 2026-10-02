@@ -2,6 +2,10 @@
 
 This wiki records the requirements, decisions, development history, and operating context for johnapaz.com. It supports contributors, AI sessions, and future writing about how the site was built.
 
+## V2 launched — October 2, 2026
+
+V2 is live on johnapaz.com from the renamed main branch. [V2 launch](V2-Launch) records content, source and deployment evidence, staging/CI checks, recovery, and remaining work. Earlier production holds are superseded by John’s explicit launch authorization.
+
 ## Start here
 
 | Page | What it contains |
