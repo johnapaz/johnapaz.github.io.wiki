@@ -2,13 +2,26 @@
 
 Last updated: October 1, 2026. This is a sequence of work, not a committed delivery schedule. No target dates have been agreed. Issue status is authoritative for individual tasks.
 
+
+
+## Current milestone and next sequence — October 1, 2026
+
+Home, professional Work, Writing/Blog and About are integrated into v2 and verified live on staging at 6ae0fcef2b773d1d44a8af088e3e7b9659d59d0a, deployment run 36954759309. Recent page branch histories and the approved README are reconciled. [About preview](https://staging.johnapaz.com/about/) · [Current requirements and evidence](V2-Requirements).
+
+1. Review About personal copy/imagery as needed (#36); implementation and integration are complete.
+2. Proper site-wide search (#26) is the next implementation workstream; the earlier deferral is lifted.
+3. Toolbar design dive (#38), preserving existing functionality while refining visual hierarchy and responsive fit.
+4. Final content, links, accessibility, mobile/Fold6, metadata, operations and release/rollback checks against the launch requirements, then a separately approved production promotion.
+
+No launch date is committed. Physical-device review remains pending. Older dated queue recommendations below are history; this sequence is current.
+
 ## Timeline
 
 | When / phase | Outcome | Dependency / exit criteria |
 | --- | --- | --- |
 | September 30, 2026 — direction recorded | Initial homepage direction and v2 requirements documented | See [V2 requirements](V2-Requirements); broader design decisions remain open |
 | Before v2 implementation — delivery foundation | Isolated staging and review workflow | [#25](https://github.com/johnapaz/johnapaz.github.io/issues/25) validated; coordinate CI/release strategy in #21 |
-| Next — responsive homepage prototype | Reviewable desktop and mobile homepage | Staging ready; exact introduction, persistent desktop layout, square grids, navigation, and normal mobile flow implemented |
+| October 1, 2026 — page integration | Home, Work, Writing/Blog and About live on staging | Recent branches integrated; safe builds and live revision verified; further device/content review remains |
 | After prototype review — remaining v2 scope | Writing, Work, About, supporting pages, and content migration | John reviews prototype; resolve platform, visual system, content selection, and remaining layouts |
 | Before launch — verification | Release-ready site and recovery instructions | Accessibility, links, responsive behavior, metadata, redirects, analytics, monitoring, deployment and rollback checked |
 | After launch — ongoing development | Maintain the site and publish useful resources and project lessons | Prioritize from the live backlog and record outcomes in the journal |
