@@ -1,6 +1,6 @@
 # Roadmap
 
-Last updated: September 30, 2026. This is a sequence of work, not a committed delivery schedule. No target dates have been agreed. Issue status is authoritative for individual tasks.
+Last updated: October 1, 2026. This is a sequence of work, not a committed delivery schedule. No target dates have been agreed. Issue status is authoritative for individual tasks.
 
 ## Timeline
 
@@ -27,3 +27,10 @@ Design exploration can continue while staging is established. The staging prereq
 - [#26 — Search](https://github.com/johnapaz/johnapaz.github.io/issues/26) and [#27 — resume downloads](https://github.com/johnapaz/johnapaz.github.io/issues/27): supporting v2 capabilities.
 
 Use the [live backlog](https://github.com/johnapaz/johnapaz.github.io/issues) for current task status. Update this roadmap when sequence, dependencies, scope, or agreed dates change.
+
+
+## Professional page progress and next queue — October 1, 2026
+
+The professional work history prototype is implemented, reviewed and approved by John, and committed on `professional-overview-preview` at `fc60f9beea5de8281e632151eb57d5536e2d0ae9`. [#35](https://github.com/johnapaz/johnapaz.github.io/issues/35) now tracks integration and validation rather than initial development. Preserve newer homepage/featured-content changes from PR #33 when integrating this older-base branch. Canonical CI, full browser/Fold6 checks and staging verification remain pending; production publication is separate.
+
+Recommended next page: **Writing index + simple article reading template**, followed by About and then dedicated project/talk pages. Search #26 remains deferred, Dark/Darker #34 remains separate, and operations #24/#29–#32 retain their existing sequence. No new deadlines are committed. See the [approved professional page requirements](https://github.com/johnapaz/johnapaz.github.io/wiki/V2-Requirements#approved-professional-work-history--october-1-2026).
