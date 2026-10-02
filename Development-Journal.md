@@ -1,5 +1,21 @@
 # Development journal
 
+## Approved résumé storytelling — October 1, 2026
+
+John approved the reviewed résumé prototype (“Love it, make it happen”) and authorized integration and wiki updates. [PR #40](https://github.com/johnapaz/johnapaz.github.io/pull/40) is merged into `v2` at `7b04338ababbfae33ed22cf80f223b7f4fa0811f`. Reviewed feature revision: `f645c66efcd49909e2abf10c6dc1b62716e9df60`. Staging selection is restored to `v2`. Education is a dedicated section with equivalent heading weight, an official UCF stacked black mark, University of Central Florida, Class of 2008, Bachelor of Arts in English and Technical Writing Track; committed at `4bd9d60ebe07493902e3ac1b5e01faca1f9bfbc3` following John’s request to give the degree appropriate prominence.
+
+- Preserve the existing `/resume/` page composition and desktop identity/contribution columns, 32px gap and 20px vertical row padding. The approved enrichment adds content height without compressing the existing spacing.
+- Each role now has a source-grounded impact statement and concise contribution summary, industry/team context, clickable work-type and technology badges, and expandable work details. The warm canyon palette, restrained raised surfaces and Bootstrap-style view controls remain consistent with the site.
+- Chronology is the default: six recent roles, with PatientPoint, Pentaho and EA Tiburon available under earlier experience. Group by primary work type or industry; all nine selected roles participate in filtering and grouped views.
+- Work type, industry, department/team and technology facets combine with AND. The filter panel starts collapsed. Badge clicks expose the corresponding facet. Copy view link preserves selections and anchors the recipient at experience. Reload and browser Back/Forward restore URL state; empty combinations have a clear recovery message.
+- URL parameters are `view=type|industry`, `work`, `industry`, `team`, `tech`, and `earlier=1`. Chronology is implicit. Reset clears facets while retaining grouping. Unknown values are ignored, and unrelated parameters are retained.
+- Mobile rows use a stacked timeline, wrapping badges, expandable details and a compact wrapping toolbar. Physical Fold6 visual confirmation remains pending; the connected review browser did not provide responsive viewport resizing.
+- Evidence comes from the September 29 résumé and September 8 saved LinkedIn export. Live LinkedIn blocked retrieval. The work-sample packet's copied Bitbucket material in its Airbnb section was excluded from new Airbnb claims. Only supported metrics were included (PatientPoint 200+ users across two countries; EA 250+ wiki pages; Atlassian more than 10 external presentations). Team labels identify documented functional context rather than guessed official org names.
+
+Canonical [feature PR CI](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36957806761) and [feature staging build/deployment](https://github.com/johnapaz/johnapaz-staging/actions/runs/36957782584) passed. Live browser checks verified all three views, combined facets, badge toggling, empty state, reset, earlier-experience persistence, reload, Back and Copy view link; desktop spacing and absence of horizontal overflow were verified. [Résumé](https://staging.johnapaz.com/resume/#experience) · [Implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-resume-story-prototype.md).
+
+The prototype's original draft/pending statements are historical and superseded by this approval record. Production promotion remains a separately approved release step. Next sequence remains site-wide search #26, toolbar refinement #38, then release checks.
+
 Capture concise outcomes and the reasoning worth revisiting or writing about. Link to issues, commits, screenshots, and experiments. Keep private conversation transcripts out of the public wiki.
 
 ## September 30, 2026 — Project record and staging prerequisite
