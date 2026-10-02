@@ -6,15 +6,17 @@ Last updated: October 1, 2026. This is a sequence of work, not a committed deliv
 
 ## Current milestone and next sequence — October 1, 2026
 
-Home, professional Work, Writing/Blog and About are integrated into v2 and verified live on staging at 5e10095de0ec0ab6131e7ad0cb24b6598f19887b, deployment run 36956446527. Recent page branch histories and the approved README are reconciled. [About preview](https://staging.johnapaz.com/about/) · [Current requirements and evidence](V2-Requirements).
+Home, professional Work, Writing/Blog and About are integrated into v2. The approved résumé storytelling enhancement is now also integrated through [PR #40](https://github.com/johnapaz/johnapaz.github.io/pull/40), merge `7b04338ababbfae33ed22cf80f223b7f4fa0811f`. Staging follows `v2` again. Education is a dedicated section with equivalent heading weight, an official UCF stacked black mark, University of Central Florida, Class of 2008, Bachelor of Arts in English and Technical Writing Track; committed at `4bd9d60ebe07493902e3ac1b5e01faca1f9bfbc3` following John’s request to give the degree appropriate prominence. Earlier revision/deployment records below are historical. [Résumé review](https://staging.johnapaz.com/resume/#experience) · [Current requirements and evidence](V2-Requirements).
 
-About #36 is approved and closed as completed after John’s final sports and comedy copy revisions. The requested replacements are verified live; canonical CI and staging deployment passed.
+Résumé enhancement is complete for the approved scope: stronger sourced accomplishments, work/tool badges, industry/team cues, expandable earlier experience and details, three views, and four URL-persistent filter facets. Feature CI/deployment and deployed desktop interaction checks passed. Mobile implementation is present; physical Fold6 visual confirmation remains a release check.
 
-1. Proper site-wide search (#26) is the next implementation workstream; the earlier deferral is lifted.
-2. Toolbar design dive (#38), preserving existing functionality while refining visual hierarchy and responsive fit.
-3. Final content, links, accessibility, mobile/Fold6, metadata, operations and release/rollback checks against the launch requirements, then a separately approved production promotion.
+About #36 remains completed after John's final sports and comedy revisions. Recent page branch histories and the approved README are reconciled.
 
-No launch date is committed. Physical-device review remains pending. Older dated queue recommendations below are history; this sequence is current.
+1. Proper site-wide search (#26).
+2. Toolbar design dive (#38), preserving existing functionality while refining hierarchy and responsive fit.
+3. Final content, links, accessibility, mobile/Fold6, metadata, operations and release/rollback checks, then separately approved production promotion.
+
+No launch date is committed. Older dated queue recommendations below are history; this sequence is current.
 
 ## Timeline
 
