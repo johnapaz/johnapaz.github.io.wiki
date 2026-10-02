@@ -40,3 +40,9 @@ Physical Fold6 verification is not claimed. External-link maintenance, dependenc
 - Live production Home, Writing, Blog, launch article, search, index, robots, and sitemap returned HTTP 200. Production is indexable; launch canonical and social image point to johnapaz.com.
 - Staging restored to follow v2 after the reviewed release candidate.
 - Sharing reminders created for October 2 and October 5 mornings, America/New_York. Social posts remain drafts for John to share.
+
+### Final sanity check
+
+Production documentation reconciliation at 0479325765cafa5453324cc5763aba0d37b10351 passed CI 37000012538 and native Pages deployment 37000011890. Integration documentation at a9f34550f354bab130e6d6f9a9466be0de762994 passed CI 37000013811. Both repos’ descriptions, website links, and topics were updated. Staging DNS check succeeded and HTTPS enforcement is enabled. Live production confirms first launch cards on Home/Writing/Blog, expanded AI disclosure, loaded portrait, working résumé download, and three archive results for diversity. The staging build-info record identifies v2 at 6e2aa6c901388e6099fa9a10cda7c94b11c6e975 from deployment 36999409606; robots disallows crawling.
+
+Settings have no classic branch protections or rulesets to migrate. Branch-rename issue #20 is completed. Search #26 records the shipped implementation while retaining broader mobile/index/performance acceptance. No physical-device or operations completion is claimed.
