@@ -1,3 +1,5 @@
+> **Current status — October 2, 2026:** V2 is live from main after John’s explicit production authorization. Search, launch article, AI disclosure, social metadata, and dual-configuration CI are delivered. [V2 launch](V2-Launch) is the current release record. Earlier milestones and production holds below are historical. Next: share the launch, deeper implementation post, physical Fold6 review, and prioritize remaining operations/toolbar/appearance/dependency work from the backlog.
+
 # Roadmap
 
 Last updated: October 1, 2026. This is a sequence of work, not a committed delivery schedule. No target dates have been agreed. Issue status is authoritative for individual tasks.
