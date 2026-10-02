@@ -12,7 +12,7 @@ John requested these remaining portfolio pages on October 1, 2026. Implementatio
 
 Coding/Projects uses the same paired-view pattern as Articles/Blog. Talks/Media is another pair. Reuse canyon colors, typography, shared toolbar, compact collapsed discovery, six-card pagination, sorting, format/technology filtering, badges, keyboard focus, and no-JavaScript fallback. Home now opens the Coding hub; Work links to the new sections.
 
-Source and maintenance details: [implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/coding-projects-media-preview/docs/v2-coding-projects-speaking.md). Catalog content lives in `_data/portfolio.yml`.
+Source and maintenance details: [implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-coding-projects-speaking.md). Catalog content lives in `_data/portfolio.yml`.
 
 ## Content verification
 
@@ -24,4 +24,4 @@ Button 2020 recording has not been recovered. Its old link incorrectly reused th
 
 ## Verification and delivery
 
-Feature preview safe Jekyll CI passed in [36959796125](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36959796125). Preview build and deployment passed in [36959853899](https://github.com/johnapaz/johnapaz-staging/actions/runs/36959853899). Deployed search, format filter, title sorting, empty results, reset, final pagination page, Coding/Projects toggle, and Talks/Media toggle passed. Desktop visual review completed. Responsive rules are implemented; physical Fold6 review remains a release check. Final v2 integration/deployment is recorded below when verified. Production promotion remains separate.
+Feature preview safe Jekyll CI passed in [36959796125](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36959796125). Preview build and deployment passed in [36959853899](https://github.com/johnapaz/johnapaz-staging/actions/runs/36959853899). Deployed search, format filter, title sorting, empty results, reset, final pagination page, Coding/Projects toggle, and Talks/Media toggle passed. Desktop visual review completed. Responsive rules are implemented; physical Fold6 review remains a release check. PR #42 merged into `v2` at `149dc742e3b3868f5b02e8b7cb48b0975b6d39b2`. Final feature safe Jekyll CI [36960041668](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36960041668) passed. Integrated staging build/deployment [36960257238](https://github.com/johnapaz/johnapaz-staging/actions/runs/36960257238) passed, with 26 generated HTML pages passing the staging checker. Live build-info.json confirms branch `v2`, that exact commit, and that run. Staging’s persistent selection remains `v2`; #41 is closed. Next: site-wide search #26, then shared toolbar review #38. Production promotion remains separate.
