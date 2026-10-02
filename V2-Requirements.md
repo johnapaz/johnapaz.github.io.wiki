@@ -1,5 +1,24 @@
 Last updated: October 1, 2026.
 
+## About and recent branch integration — October 1, 2026
+
+Implemented [About #36](https://github.com/johnapaz/johnapaz.github.io/issues/36) in [PR #37](https://github.com/johnapaz/johnapaz.github.io/pull/37), merged into v2 at 5fbef539759b2f19406f1bbae849311315ed7bc5. The subsequent README merge, 6ae0fcef2b773d1d44a8af088e3e7b9659d59d0a, is the current staging source revision.
+
+- /about/ is a single-column page: introduction, arms-crossed splash photograph, readable personal narrative and a simple contact footer. Covers interests, pre-Atlassian life, Australia, creative writing, comedy, gardening and football/soccer. Copy is an editorial draft for John's review; relocation dates are not invented.
+- Exact source photo: assets/images/John-splash-1.png. Full pose retained in responsive 480/736px WebP exports (30/54 KB versus the original 650 KB), with intrinsic dimensions and descriptive alt text.
+- Biography is grounded in John's published January 2019 non-techies essay. Preserve /my-story/ speaking material and featured-talk link. Navigation and About Me tile now reach /about/. Removed the duplicate root theme stub competing for /about/.
+- Landing-screen-tiles, professional-overview-preview, and about-page-preview are all ancestors of v2. Writing/Blog is integrated in dfcc846. The recent production README is also merged into v2; old Ver2/docu experiments and Dependabot are outside this recent page-work integration.
+
+Canonical About CI [36954410201](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36954410201) and integrated-page CI [36954625591](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36954625591) passed. Final staging publication [36954759309](https://github.com/johnapaz/johnapaz-staging/actions/runs/36954759309) passed; build-info records v2 at 6ae0fcef2b773d1d44a8af088e3e7b9659d59d0a. Browser checks confirmed the full portrait, all six narrative headings, canonical URL, desktop no-overflow, Resume dropdown, and Writing pagination/search/reset. Physical Fold6 review remains pending. [Live About page](https://staging.johnapaz.com/about/) · [Implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-about-page.md). Production promotion remains separate.
+
+### Next course, superseding the earlier search deferral
+
+1. Proper site-wide search [#26](https://github.com/johnapaz/johnapaz.github.io/issues/26): build-maintained public-content index, useful cross-page results and compact accessible entry point. Keep Writing's collapsed local filter/search distinct.
+2. Shared toolbar design dive [#38](https://github.com/johnapaz/johnapaz.github.io/issues/38): preserve all functionality John likes, then review hierarchy, alignment, spacing, corners, menu wrapping, search placement and mobile/Fold behavior across pages.
+3. Final content/link/accessibility/responsive checks and review the exact staging revision before production promotion.
+
+
+
 ## Current accepted landing screen — October 1, 2026
 
 John approved the actual staging preview and authorized merging [PR #33](https://github.com/johnapaz/johnapaz.github.io/pull/33) into `v2`. Merge commit: `bff4688d3f4bf79bfddba2c8f952ac15ffc4832c`. This is the accepted landing-screen baseline; the dated iterations below preserve development history.
