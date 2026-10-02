@@ -1,3 +1,5 @@
+> **Release status — October 2, 2026:** John explicitly authorized V2 production publication. V2 is live on main; the earlier staging-only holds below are historical. [V2 launch](V2-Launch) records launch article, comparison/screenshot/portrait, AI disclosure, search, CI, metadata, deployment, verification and remaining scope. Physical Fold6 review and broader operations remain tracked separately.
+
 Last updated: October 1, 2026.
 
 ## Approved résumé storytelling — October 1, 2026
