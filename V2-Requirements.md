@@ -13,6 +13,28 @@ John approved the actual staging preview and authorized merging [PR #33](https:/
 Final review-source CI run 36945188105 and staging run 36945183149 passed. Browser review confirmed half-height tiles, restored label size, six distinct ink shades, nine featured cards and no horizontal overflow. Physical Fold6 verification remains a separate check. Staging now follows `v2` again instead of the temporary review commit. This merge does not publish to production. [Implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-homepage-prototype.md).
 
 
+
+
+## Writing and Blog integration — October 1, 2026
+
+John approved the Writing/Blog draft and requested collapsible search/filter controls, closed by default, with less space above the articles. Committed to v2 in dfcc84651acd0451d7e384cf12f540cd5b8343fc, preserving the accepted homepage and integrating the previously approved professional Work page.
+
+- /writing/: article tiles, title/topic/description search, topic filtering, four sort choices, reset, empty state, and six articles per page. Pagination remains visible even on a single page. Search & filter is a native disclosure closed on initial load; collapsing preserves selections and shows an Active indicator when nondefault. This is catalog-local discovery; global search #26 remains deferred.
+- /blog/: a Blog section heading and single-column newsletter-style archive, using the ordinary page scrollbar and links to original stories. No signup/subscription service is included.
+- Initial catalog has ten sourced articles/drafts. Unverified publication dates are omitted and undated items sort after dated entries. Completeness and further content migration remain open.
+- Navigation and homepage destinations now reach the dedicated pages. Interior toolbar remains one row where it fits; narrow layouts retain compact joined downloads and constrained wrapping menus.
+
+[Implementation and validation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-writing-blog.md). Local Liquid/Sass, JavaScript syntax, DOM interaction/pagination and workflow YAML/shell checks passed. Canonical source CI and staging publication were initiated; their results must be checked before claiming live verification. Physical Fold6 review remains pending. Production promotion is separate.
+
+### Branch-based staging review
+
+Staging workflow commit 073be5b471b467bbab9cf4aad40f48e5856c8446 adds a persistent staging-source.txt selection (currently v2) and an optional source_ref input for manual runs. Select a feature branch in that file to keep its latest commits/merges on staging; changing the file triggers publication. Manual overrides apply to one run. The existing 30-minute schedule reads the saved selection, so source pushes are picked up on scheduled refresh rather than instant cross-repository push events. One shared staging URL displays the selected source; build-info.json records its actual ref and commit. [Workflow guide](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/staging.md).
+
+### Next authorized page
+
+About work #36 has started with the source/image audit. Approved direction: single-column page, the arms-crossed splash photograph, interests, life before Atlassian, journey to Australia, creative writing, comedy, gardening, and sports emphasizing football/soccer. Exact photo visually confirmed as assets/images/John-splash-1.png. Verify biography/chronology before specific claims and preserve the current speaking content and links. [Preparation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-about-preparation.md).
+
+
 ## Purpose and principles
 Share what John knows, document what he makes, and help people find reasons to work with him. Support professional opportunities, useful guides, writing, speaking, and experiments. The site should remain useful outside a job hunt and accommodate interests beyond the tech industry.
 
