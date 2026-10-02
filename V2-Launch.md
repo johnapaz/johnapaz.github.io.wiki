@@ -21,7 +21,7 @@ Production publishes from main/root. Integration remains v2 and staging remains 
 
 ## Final promotion evidence
 
-The reviewed staging head was 0affc08. PR [#49](https://github.com/johnapaz/johnapaz.github.io/pull/49) promoted v2 into main and merged as 5177c98 on October 2, 2026. Local production and staging safe Jekyll builds passed for 29 HTML pages and 722 internal links/assets/anchors. The staging privacy checker passed.
+The integration head used for the first promotion was 0affc08; it did not include the actual live feature-branch staging revision. PR [#49](https://github.com/johnapaz/johnapaz.github.io/pull/49) promoted v2 into main and merged as 5177c98 on October 2, 2026. Local production and staging safe Jekyll builds passed for 29 HTML pages and 722 internal links/assets/anchors. The staging privacy checker passed.
 
 The previous local release validation also passed CI and live staging checks for the launch article, screenshot, AI disclosure, search, navigation, and downloads. The inherited local Ruby 3 compatibility shim was used locally; canonical CI uses Ruby 2.7/Bundler 2.4.22.
 
@@ -32,3 +32,7 @@ Physical Fold6/full accessibility verification, external-link maintenance, depen
 ## Recovery
 
 [Release guide](https://github.com/johnapaz/johnapaz.github.io/blob/main/docs/releasing.md). Previous V1 production commit: 51809fc5f070650bdb8c8d408b09278db1fa5743. Revert the release merge on main and verify Pages. Never deploy a staging artifact into production.
+
+## Corrected staging promotion
+
+PR [#50](https://github.com/johnapaz/johnapaz.github.io/pull/50) promoted the actual live staging revision d2065ffc52b5345e00fb23a87c0fb22f330c842e into main as 1b136c4f72e09b9a7634b8bd393340c49bdb1338. It includes inline rollout search, narrow-screen navigation, Original/Dark/Darker appearance controls, and admin entry/dashboard source. The first promotion (#49) omitted these changes because staging was pinned to a feature revision rather than v2. Future release checks must compare live staging build-info.json with the source being promoted. Admin backend activation remains pending Cloudflare configuration.
