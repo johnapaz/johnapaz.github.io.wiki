@@ -24,7 +24,7 @@ John approved the Writing/Blog draft and requested collapsible search/filter con
 - Initial catalog has ten sourced articles/drafts. Unverified publication dates are omitted and undated items sort after dated entries. Completeness and further content migration remain open.
 - Navigation and homepage destinations now reach the dedicated pages. Interior toolbar remains one row where it fits; narrow layouts retain compact joined downloads and constrained wrapping menus.
 
-[Implementation and validation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-writing-blog.md). Local Liquid/Sass, JavaScript syntax, DOM interaction/pagination and workflow YAML/shell checks passed. Canonical source CI and staging publication were initiated; their results must be checked before claiming live verification. Physical Fold6 review remains pending. Production promotion is separate.
+[Implementation and validation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-writing-blog.md). Local Liquid/Sass, JavaScript syntax, DOM interaction/pagination and workflow YAML/shell checks passed. Canonical [source CI run 36954016994](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36954016994) and [staging build/deploy run 36954035058](https://github.com/johnapaz/johnapaz-staging/actions/runs/36954035058) passed. Live HTTPS browser review verified closed discovery by default, search and topic filtering, reset, pagination to the remaining four articles, and no desktop overflow. Blog has eight entries in one 720px reading column with no desktop overflow. Physical Fold6 review remains pending. Production promotion is separate.
 
 ### Branch-based staging review
 
