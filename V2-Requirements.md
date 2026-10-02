@@ -211,3 +211,19 @@ Implemented on PR #33 in fd2d65d5b8ef278133e65e0fde10c11ac28af73d; preview on st
 The 50% reduction applies to section tile height, not title size. Preserve the column widths. Restore the prior label size rule (`clamp(1.25rem, 7.5cqw, 2rem)`), while keeping left alignment, softer italic Palatino-family lettering, and the subtle embossed light/dark text shadow. John explicitly reconfirmed the font styling and texture changes. Each tile now has its own cocoa text shade following the sand/clay palette: #634832, #60412E, #5A412B, #573A28, #513923, #4E3323 in reading order.
 
 Desktop height is half the previous iteration at the same viewport. Tablet/mobile use half-height aspect ratios with a 90px minimum for legible full-size labels. Retain six distinct solid backgrounds, unique shaded hover feedback, shallow raised shadows, and featured content below the six tiles. This supersedes the smaller-label interpretation above. Implemented in PR #33 on landing-screen-tiles, commit bb64abe4a86e47c4385e8688c217cfa9588d7a9c. Review staging before merging v2.
+
+
+## Approved professional work history — October 1, 2026
+
+John approved the reviewed professional overview and authorized its feature-branch commit. Preserve `/resume/` and the provisional Work navigation label.
+
+- Identity line: **John A. Paz | Professional Work History**.
+- Main heading: **Clear Communication**.
+- Lead: **Curiosity-driven storyteller known for technical depth; tinkerer-developer**.
+- Remove Explore my work and Get in touch actions and the contact footer.
+- Include capabilities, selected portfolio/code samples, selected experience and education. Experience is grounded in the September 29, 2026 resume; downloads reuse `_data/downloads.yml`, including Combined packet disclosure.
+- Explicit espresso heading/lead colors prevent pale inherited text. Mobile Resume/Portfolio controls remain joined at 36px height. Menus anchor to the full toolbar with 20px gutters; labels wrap beside metadata instead of extending off-screen.
+
+Committed on [professional-overview-preview](https://github.com/johnapaz/johnapaz.github.io/tree/professional-overview-preview), commit `fc60f9beea5de8281e632151eb57d5536e2d0ae9`. [Implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/professional-overview-preview/docs/v2-professional-overview.md). John reviewed the in-conversation preview; this is not a staging or production publication. Local Liquid/Sass, copy, downloads, anchors, JS syntax and whitespace checks passed. Canonical Jekyll/CI, full browser/Fold6 matrix, integration with the latest homepage branch and staging verification remain under #35. The branch starts from `6051fb6`; preserve newer homepage revisions during integration. Dark/Darker remains #34; search remains deferred #26.
+
+Next page recommendation: Writing index + simple article template, then About; dedicated project/talk pages follow as content warrants.
