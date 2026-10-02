@@ -12,7 +12,7 @@ Résumé enhancement is complete for the approved scope: stronger sourced accomp
 
 About #36 remains completed after John's final sports and comedy revisions. Recent page branch histories and the approved README are reconciled.
 
-Coding/Projects and the recovered Talks/Media archive are complete in [PR #42](https://github.com/johnapaz/johnapaz.github.io/pull/42), merge `149dc742e3b3868f5b02e8b7cb48b0975b6d39b2`. The archive contains 16 speaking/slide records and seven media records; sources, unavailable recordings, provenance, and validation are documented in [Coding Projects and Speaking Archive](Coding-Projects-and-Speaking-Archive). Staging publication of the integrated revision is underway.
+Coding/Projects and the recovered Talks/Media archive are complete in [PR #42](https://github.com/johnapaz/johnapaz.github.io/pull/42), merge `149dc742e3b3868f5b02e8b7cb48b0975b6d39b2`. The archive contains 16 speaking/slide records and seven media records; sources, unavailable recordings, provenance, and validation are documented in [Coding Projects and Speaking Archive](Coding-Projects-and-Speaking-Archive). Integrated staging publication is verified in run [36960257238](https://github.com/johnapaz/johnapaz-staging/actions/runs/36960257238); live build-info.json matches `v2` commit `149dc742e3b3868f5b02e8b7cb48b0975b6d39b2`.
 
 1. Proper site-wide search (#26).
 2. Toolbar design dive (#38), preserving existing functionality while refining hierarchy and responsive fit.
