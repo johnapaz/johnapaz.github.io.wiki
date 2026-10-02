@@ -1,6 +1,7 @@
 ## Development wiki
 
 - [Home](Home)
+- [V2 launch](V2-Launch)
 - [Roadmap](Roadmap)
 - [V2 requirements](V2-Requirements)
 - [Decision log](Decision-Log)
