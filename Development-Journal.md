@@ -1,3 +1,7 @@
+## October 2, 2026 — V2 production launch
+
+John authorized the final launch. Published the launch article and audience-specific social drafts; added V1/V2 split thumbnail, actual screenshot, existing About portrait fallback, reusable AI-assistance disclosure, featured launch placement, search, SEO metadata, and dual-configuration CI/link checks. Native master → main rename and PR #44 production promotion completed; Pages and HTTPS verified. Both repo READMEs/details and wiki release status updated. Sharing reminders created for October 2 and October 5 mornings. [V2 launch](V2-Launch) holds source/deployment SHAs, evidence, recovery and limitations. Google Photos secure sign-in did not complete; physical Fold6 and broader operations remain follow-ups. Earlier entries below are history.
+
 # Development journal
 
 ## Final integrated résumé and Education staging verification — October 1, 2026
