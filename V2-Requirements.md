@@ -1,5 +1,18 @@
 Last updated: October 1, 2026.
 
+## Current accepted landing screen — October 1, 2026
+
+John approved the actual staging preview and authorized merging [PR #33](https://github.com/johnapaz/johnapaz.github.io/pull/33) into `v2`. Merge commit: `bff4688d3f4bf79bfddba2c8f952ac15ffc4832c`. This is the accepted landing-screen baseline; the dated iterations below preserve development history.
+
+- Six rectangular section links retain the approved order: About Me / My Blog; Resume & Portfolio / Code & Projects; Guides & Articles / Talks & Presentations.
+- Tiles are half the prior review height with column widths preserved. Labels retain their previous size, left alignment, softer italic Palatino-family lettering, and a faint embossed text shadow.
+- The left column progresses through sand tones and the right through clay tones. Each tile has a distinct solid background and corresponding cocoa text shade. Hover/focus subtly shades that tile’s own color and lifts 2px; shallow shadows keep the raised feel restrained. Reduced-motion support remains.
+- A quiet separator follows the six section tiles, then nine compact featured cards: three desktop columns, two tablet columns, one narrow mobile column.
+- Preserve the existing introduction, toolbar and downloads. Search remains deferred (#26); Dark/Darker themes remain separate (#34).
+
+Final review-source CI run 36945188105 and staging run 36945183149 passed. Browser review confirmed half-height tiles, restored label size, six distinct ink shades, nine featured cards and no horizontal overflow. Physical Fold6 verification remains a separate check. Staging now follows `v2` again instead of the temporary review commit. This merge does not publish to production. [Implementation notes](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/v2-homepage-prototype.md).
+
+
 ## Purpose and principles
 Share what John knows, document what he makes, and help people find reasons to work with him. Support professional opportunities, useful guides, writing, speaking, and experiments. The site should remain useful outside a job hunt and accommodate interests beyond the tech industry.
 
