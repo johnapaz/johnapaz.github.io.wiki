@@ -1,0 +1,32 @@
+# V2 Launch — October 2, 2026
+
+John authorized the final V2 release, launch announcement, master → main rename, repository/README/wiki updates, and sharing reminders. The article covers the design process, challenges, AI collaboration, staging, feature previews, CI, and the future; a deeper implementation walkthrough remains a future post.
+
+## Delivered content
+
+- Native article: [A new home for my work, writing, and curiosity](https://johnapaz.com/blog/website-v2-launch/).
+- Split V1/V2 thumbnail uses AI-assisted screenshot composition; a separate unaltered V2 browser screenshot is embedded in the article.
+- The launch leads Home featured content, Writing, and Blog.
+- LinkedIn, Facebook, and Threads drafts: [launch-social-posts.md](https://github.com/johnapaz/johnapaz.github.io/blob/main/docs/launch-social-posts.md).
+- Reusable AI disclosure: ai_assistance.level/detail, compact expandable pill. Actual role labels describe extent; no invented percentages. Historical articles are not relabeled without evidence.
+- Google Photos was signed out and secure sign-in did not complete. The existing About portrait is the documented fallback; no claim of a newly selected Photos image.
+
+## Release implementation
+
+Site-wide static search covers site pages, article links, projects, talks, and media. Navigation uses a compact search icon. Production canonical URL is normalized; layouts include canonical/OG/Twitter metadata. The launch has BlogPosting structured data. Production has robots and a sitemap; staging remains noindex, analytics disabled, and independently deployed.
+
+Source CI builds both production and staging. New scripts/check-site.py checks internal pages, assets/downloads/srcset, and fragments, plus launch placement/metadata. The staging repository runs that checker before deploying. Production builds specify repository/baseurl explicitly after CI exposed a missing GitHub-metadata inference.
+
+Production remains native GitHub Pages from main/root after the authorized native branch rename. Integration remains v2 and staging remains a separate repo, with feature/pinned-ref selection. Both READMEs explain design authorship, AI assistance, technologies, and release flow. Build badges describe builds, not uptime.
+
+## Evidence and limitations
+
+Local production and staging safe Jekyll builds passed for 28 HTML pages and 705 internal links/assets/anchors. The staging privacy checker passed. An intentionally missing link was detected, then removed. JS syntax and whitespace checks passed. Live staging article/image/disclosure and search interactions verified. The inherited local Ruby 3 compatibility shim was used locally; canonical CI uses Ruby 2.7/Bundler 2.4.22.
+
+Release PR: [#43](https://github.com/johnapaz/johnapaz.github.io/pull/43). Initial staging run [36996686851](https://github.com/johnapaz/johnapaz-staging/actions/runs/36996686851) succeeded. Final CI, production merge/deployment SHA, Pages configuration, live checks, and reminder confirmations are recorded below after they complete.
+
+Physical Fold6 verification is not claimed. External-link maintenance, dependency modernization, broader toolbar refinement, dark modes, monitoring/admin, and analytics retain their own backlog; internal validation does not satisfy all of #19. V2 launch does not silently close the operations scope of #22/#24.
+
+## Recovery
+
+[Release guide](https://github.com/johnapaz/johnapaz.github.io/blob/main/docs/releasing.md). Previous V1 production commit: 51809fc5f070650bdb8c8d408b09278db1fa5743. Revert the release merge on main and verify Pages; never deploy the staging artifact to production. Existing clone branch-update commands are documented in the guide.
