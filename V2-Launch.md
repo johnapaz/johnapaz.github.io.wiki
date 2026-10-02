@@ -23,10 +23,20 @@ Production remains native GitHub Pages from main/root after the authorized nativ
 
 Local production and staging safe Jekyll builds passed for 28 HTML pages and 705 internal links/assets/anchors. The staging privacy checker passed. An intentionally missing link was detected, then removed. JS syntax and whitespace checks passed. Live staging article/image/disclosure and search interactions verified. The inherited local Ruby 3 compatibility shim was used locally; canonical CI uses Ruby 2.7/Bundler 2.4.22.
 
-Release PR: [#43](https://github.com/johnapaz/johnapaz.github.io/pull/43). Initial staging run [36996686851](https://github.com/johnapaz/johnapaz-staging/actions/runs/36996686851) succeeded. Final CI, production merge/deployment SHA, Pages configuration, live checks, and reminder confirmations are recorded below after they complete.
+Release PR: [#43](https://github.com/johnapaz/johnapaz.github.io/pull/43). Initial staging run [36996686851](https://github.com/johnapaz/johnapaz-staging/actions/runs/36996686851) succeeded. Final rollout evidence is recorded below.
 
 Physical Fold6 verification is not claimed. External-link maintenance, dependency modernization, broader toolbar refinement, dark modes, monitoring/admin, and analytics retain their own backlog; internal validation does not satisfy all of #19. V2 launch does not silently close the operations scope of #22/#24.
 
 ## Recovery
 
 [Release guide](https://github.com/johnapaz/johnapaz.github.io/blob/main/docs/releasing.md). Previous V1 production commit: 51809fc5f070650bdb8c8d408b09278db1fa5743. Revert the release merge on main and verify Pages; never deploy the staging artifact to production. Existing clone branch-update commands are documented in the guide.
+
+## Completed rollout
+
+- Source CI [36997434841](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36997434841) passed both build configurations.
+- [PR #43](https://github.com/johnapaz/johnapaz.github.io/pull/43) merged into v2 at 6e2aa6c901388e6099fa9a10cda7c94b11c6e975.
+- Native master → main rename completed and retargeted the release PR. [PR #44](https://github.com/johnapaz/johnapaz.github.io/pull/44) merged into main at e1ded33305b0213170dca3644f268f470d566fa8.
+- Native Pages deployment [36998885890](https://github.com/johnapaz/johnapaz.github.io/actions/runs/36998885890) succeeded. Pages serves main/root, retains johnapaz.com, and Enforce HTTPS is checked.
+- Live production Home, Writing, Blog, launch article, search, index, robots, and sitemap returned HTTP 200. Production is indexable; launch canonical and social image point to johnapaz.com.
+- Staging restored to follow v2 after the reviewed release candidate.
+- Sharing reminders created for October 2 and October 5 mornings, America/New_York. Social posts remain drafts for John to share.
