@@ -2,6 +2,16 @@
 
 Owner: John Paz. Parent issue: [#24](https://github.com/johnapaz/johnapaz.github.io/issues/24).
 
+## Current delivery — October 21, 2026
+
+Initial owner dashboard is live after [#62](https://github.com/johnapaz/johnapaz.github.io/pull/62), production merge `905bbc30a08b6b3ba53d18552b65fb5bdd87a47d`. Pages deployment `38642716291` and validation `38642716512` passed October 14. Authenticated 28-day production/staging reports loaded; both health widgets were Operational and showed deployed revisions. John reports it is working. Earlier not-provisioned/pending-activation statements below are historical.
+
+#31 stays open for full deployed authorization, sharing/revocation, GA4 reconciliation, source/deployment activity, independent monitoring and full responsive/accessibility/physical Fold6 acceptance. #64 referrals/drilldowns and #65 Not John arcade are post-launch enhancements.
+
+[#66](https://github.com/johnapaz/johnapaz.github.io/issues/66) is in review in [PR #67](https://github.com/johnapaz/johnapaz.github.io/pull/67). Its first increment stops future collection on excluded browsers, preserves consent and provides Undo. It does not filter/delete historical sessions. The untracked `/analytics-preferences/` page works per browser/device/origin; production and staging each need a setting. Public Admin and protected dashboard source link to it. Feature and documentation CI passed (39673997569, 39674453453); staging and coordinated release review remain. Pages and private Worker assets deploy separately.
+
+[#68 — Protected staging admin](https://github.com/johnapaz/johnapaz.github.io/issues/68) adds independent staging of the dashboard code/assets/backend, estimated at **6–10 engineering hours**, typically **1–2 working days** once account access is ready. The live dashboard already reports staging traffic. Creating this issue does not provision infrastructure.
+
 ## Approved scope
 
 - Public status and tested outage/recovery alerts: #30. Availability, build activity, and audience engagement are distinct signals. Show timestamps and Unknown/stale states.
