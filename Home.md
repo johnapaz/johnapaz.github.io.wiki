@@ -1,3 +1,7 @@
+> **October 21 update — build prerequisite resolved:** [#69](https://github.com/johnapaz/johnapaz.github.io/issues/69) is fixed through merged source [PR #70](https://github.com/johnapaz/johnapaz.github.io/pull/70) and staging-controller [PR #1](https://github.com/johnapaz/johnapaz-staging/pull/1). Declared Ruby 3.3.9 and frozen dependencies preserve patched ZIP. Exact-source staging, source CI and native production Pages pass; production is `2f7bb8a13e7f36678014d533b70ed19a4f6c54cc`. John delegated technical review/merge while retaining branches, PRs, checks and rollback.
+>
+> Browser-exclusion [PR #67](https://github.com/johnapaz/johnapaz.github.io/pull/67) includes the prerequisite. Candidate `e7200fc` passed frozen CI and live staging controls/persistence/consent/keyboard checks in [39679279467](https://github.com/johnapaz/johnapaz-staging/actions/runs/39679279467). No feature release or private Worker deployment is claimed. Saved staging `4fd49e45ea77bd59ed82ebb6b539e705a9b6c4de` was restored and verified in [39679563070](https://github.com/johnapaz/johnapaz-staging/actions/runs/39679563070). Worker coordination and full network/narrow/device acceptance remain. #68 retains its 6–10 hour estimate. [Current release notes](Release%E2%80%90Notes). Earlier blocker records below are history.
+
 # johnapaz.com development wiki
 
 This wiki records the requirements, decisions, development history, and operating context for johnapaz.com. It supports contributors, AI sessions, and future writing about how the site was built.
