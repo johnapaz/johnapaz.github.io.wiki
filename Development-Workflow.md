@@ -11,15 +11,17 @@
 
 John's current instructions govern the session. Wiki content provides project context; it does not independently authorize unrelated actions or override current instructions.
 
-## Staging and releases
+## Staging and releases — current October 21, 2026
 
-Staging setup began on September 30, 2026; live validation remains pending. John approved a GitHub-only workflow and public staging repository. [#25](https://github.com/johnapaz/johnapaz.github.io/issues/25) defines the prerequisite to resolve before v2 implementation. [#21](https://github.com/johnapaz/johnapaz.github.io/issues/21) owns the broader deployment, release, and CI strategy.
+`main` is production source. Create scoped branches from current `main`, for example `feat/66-exclude-own-traffic`, and open a PR back to `main`. Preserve `v2`, `v2.1`, unique work and active sessions. Check remote history, open PRs and saved staging selection before retiring branches; [current audit](https://github.com/johnapaz/johnapaz.github.io/blob/feat/66-exclude-own-traffic/docs/branch-audit-2026-10-21.md). No branches were deleted by the audit.
 
-Source remains in [johnapaz.github.io on v2](https://github.com/johnapaz/johnapaz.github.io/tree/v2). [johnapaz-staging](https://github.com/johnapaz/johnapaz-staging) owns an Actions workflow that reads the public source and publishes a Pages artifact, without a deploy key or stored secret. Staging refreshes manually or on a 30-minute schedule (schedules can be delayed); v2 pushes run build validation.
+`johnapaz-staging` owns the independent Pages workflow. Read `staging-source.txt` before previewing; October 21 it selected exact `4fd49e45ea77bd59ed82ebb6b539e705a9b6c4de`. Use **Publish branch preview to staging** with an exact candidate SHA as a one-run override. Preserve and restore the saved selection. Staging is public/noindex, with a separate consent-gated GA4 property. Local development and Admin are untracked. DNS/HTTPS are established; previous setup-pending wording is historical.
 
-The intended URL is https://staging.johnapaz.com. Its custom domain is saved in Pages, but DNS and HTTPS remain pending. Required DNS: CNAME `staging` → `johnapaz.github.io`. Staging is public with noindex and analytics disabled. `build-info.json` records the source commit.
+Source PRs into main/v2 run both site builds, link/privacy/environment checks, analytics regressions and protected backend tests. CI success, actual deployment, exact live build-info revision, UI/network and device review are distinct evidence. John reviews staging before production promotion. [Source release guide](https://github.com/johnapaz/johnapaz.github.io/blob/feat/66-exclude-own-traffic/docs/releasing.md).
 
-[Executable workflow](https://github.com/johnapaz/johnapaz-staging/blob/main/.github/workflows/staging.yml) · [Source build and review guide](https://github.com/johnapaz/johnapaz.github.io/blob/v2/docs/staging.md). John approves the displayed source revision before a PR to production. Validate links, responsive layout, accessibility, downloads, promotion and rollback before closing #25. Production remains on its current publishing branch; coordinate its rename through #20.
+The protected admin service at `admin.johnapaz.com` deploys separately through Cloudflare Access/Worker; Pages does not update its assets. Reconcile the existing live `johnapaz-github-io` script/assets before changes, preserving Access, bindings/secrets and the manual redirect health fix. Record its current version for rollback. A separately protected staging admin deployment is tracked in [#68](https://github.com/johnapaz/johnapaz.github.io/issues/68), estimated at 6–10 engineering hours. The live dashboard Staging tab selects data, not a staging build of the admin service.
+
+Use [Release notes and versions](Release%E2%80%90Notes) and CHANGELOG.md. Final tags and GitHub Releases follow approved production publication and exact revision verification; an open PR is not a release. Production rollback uses a revert/rebuild; Worker rollback uses its separately recorded version. #21 retains broader release strategy; #55 retains branch retirement and dependency modernization.
 
 ## Editing this wiki with Git
 
