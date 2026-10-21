@@ -28,3 +28,9 @@ Exclude this browser / Undo stops future collection while preserving consent. Av
 See [PR #67](https://github.com/johnapaz/johnapaz.github.io/pull/67), [#66](https://github.com/johnapaz/johnapaz.github.io/issues/66), and the [release guide](https://github.com/johnapaz/johnapaz.github.io/blob/feat/66-exclude-own-traffic/docs/releasing.md). Local analytics/exclusion regressions and all six protected backend tests passed. Full CI passed at feature commit c1010eb and documentation commit 0370188 (runs 39673997569 and 39674453453). Staging UI/network, keyboard/narrow/device verification and release coordination remain to be recorded.
 
 A separate protected staging dashboard is tracked in [#68](https://github.com/johnapaz/johnapaz.github.io/issues/68), estimated at 6–10 engineering hours once account access is ready. The live dashboard already reports staging traffic; independent staging of its code/assets/backend is the gap.
+
+## Release blocker — October 21, 2026
+
+Staging preview run [39675317815](https://github.com/johnapaz/johnapaz-staging/actions/runs/39675317815) failed before deployment: committed rubyzip 3.4.0 requires Ruby >=3.0, but the publisher uses Ruby 2.7.8. Source CI had passed after silently re-resolving to rubyzip 2.4.1, so green source builds do not establish committed-lockfile compatibility. [#69](https://github.com/johnapaz/johnapaz.github.io/issues/69) tracks fixing the runtime/dependency mismatch and making CI enforce the lockfile. No dependency downgrade or workflow bypass was made.
+
+Live build-info still identifies `4fd49e45ea77bd59ed82ebb6b539e705a9b6c4de`; the saved selection is unchanged. PR #67 stays draft pending that prerequisite, live staging review and coordinated release. The #68 estimate assumes working build tooling; resolve/re-estimate that prerequisite separately.
